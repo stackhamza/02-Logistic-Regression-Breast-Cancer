@@ -25,6 +25,11 @@ Classifies breast tumor samples as **malignant** or **benign** from 30 features 
 4. Fit `LogisticRegression`.
 5. Evaluate with accuracy, precision, recall, F1, confusion matrix, and ROC-AUC.
 
+
+## Jupyter Notebook
+
+`logistic_regression.ipynb` walks through the same project step-by-step with markdown explanations between cells, using the full real Breast Cancer Wisconsin dataset (569 samples) — same as the .py script; it's the complete published dataset. Open it in Jupyter, VS Code, or directly on GitHub (renders automatically).
+
 ## Run it
 
 ```bash
@@ -37,6 +42,7 @@ python logistic_regression.py
 ```
 02-logistic-regression-breast-cancer/
 ├── logistic_regression.py
+├── logistic_regression.ipynb      # Jupyter notebook version (larger dataset, step-by-step)
 ├── requirements.txt
 ├── README.md
 └── screenshots/
